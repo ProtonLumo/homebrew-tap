@@ -6,23 +6,23 @@ class Lumo < Formula
 
   on_macos do
     on_arm do
-      url "https://lumo.protondownload.com/code/0.6.9/lumo-aarch64-apple-darwin.tar.gz"
-      sha256 "ec901cba58624837891118ff4fc8212cc036c295331e27d49b4ee77ff34262c2"
+      url "https://lumo.protondownload.com/code/0.6.10/lumo-aarch64-apple-darwin.tar.gz"
+      sha256 "b282a4879a196d8703c7396db1265841f148602bba069845c66fe6416b915912"
     end
     on_intel do
-      url "https://lumo.protondownload.com/code/0.6.9/lumo-x86_64-apple-darwin.tar.gz"
-      sha256 "8dde5413e953c0ac0d1c060b35756acfce125f268569f0df7dc48f97b09d4425"
+      url "https://lumo.protondownload.com/code/0.6.10/lumo-x86_64-apple-darwin.tar.gz"
+      sha256 "5cef7bbed8f1dc97891fec0f18be15d07c30caaced4e2a13ccc51ee27280456f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://lumo.protondownload.com/code/0.6.9/lumo-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "45b60c1c1ccf61c2a9fbc980797d7596bb730026f708e8650c92d4cd70420651"
+      url "https://lumo.protondownload.com/code/0.6.10/lumo-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "72be3e05f5538f9671f0a6739e81a840a2ffe231f52b748eeece2768a23ae3e3"
     end
     on_intel do
-      url "https://lumo.protondownload.com/code/0.6.9/lumo-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "46c06f128dc8967bb27f9bc06ac9eda44b767815bdae1ab62212a836c6c7df21"
+      url "https://lumo.protondownload.com/code/0.6.10/lumo-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cac5518e45d2508f1d8080dc4ac79609ac8019535f53a9b3a0f773ec85512a3f"
     end
   end
 
